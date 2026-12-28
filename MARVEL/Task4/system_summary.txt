@@ -1,0 +1,18 @@
+========== SYSTEM SUMMARY ==========
+Operating Environment:
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+
+CPU Architecture:
+aarch64
+
+CPU Information:
+Architecture:                            aarch64
+CPU(s):                                  10
+On-line CPU(s) list:                     0-9
+Vendor ID:                               Apple
+Model name:                              -
+
+Linux Kernel Version:
+7.0.14-linuxkit
+
+====================================

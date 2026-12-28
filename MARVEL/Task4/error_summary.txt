@@ -1,0 +1,2 @@
+      3 Disk space low
+      2 Network connection failed
