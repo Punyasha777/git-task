@@ -1,0 +1,22 @@
+====================================
+       SYSTEM HEALTH REPORT
+====================================
+
+1. SYSTEM UPTIME
+up 17 minutes
+
+2. CPU CORE COUNT (LOGICAL)
+10
+
+3. MEMORY INFORMATION
+MemTotal:        8124444 kB
+MemFree:         7231044 kB
+MemAvailable:    7678868 kB
+
+4. ACTIVE USER PROCESSES
+    PID COMMAND         %MEM
+    201 bash             0.0
+    254 ps               0.0
+    250 system_health.s  0.0
+
+====================================

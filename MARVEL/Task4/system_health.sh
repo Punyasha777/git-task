@@ -1,36 +1,27 @@
-
 #!/bin/bash
 
-# =====================================
-# SYSTEM HEALTH REPORT
-# Task 4: Hack the Hardware
-# =====================================
+REPORT="$HOME/workspace/audit_logs/system_health_report.txt"
 
-REPORT="system_health_report.txt"
-
-echo "=====================================" > "$REPORT"
+echo "====================================" > "$REPORT"
 echo "       SYSTEM HEALTH REPORT" >> "$REPORT"
-echo "=====================================" >> "$REPORT"
+echo "====================================" >> "$REPORT"
 
-# System uptime
 echo "" >> "$REPORT"
-echo "SYSTEM UPTIME:" >> "$REPORT"
+echo "1. SYSTEM UPTIME" >> "$REPORT"
 uptime -p >> "$REPORT"
 
-# CPU core count
 echo "" >> "$REPORT"
-echo "CPU CORE COUNT:" >> "$REPORT"
+echo "2. CPU CORE COUNT (LOGICAL)" >> "$REPORT"
 nproc >> "$REPORT"
 
-# Memory information
 echo "" >> "$REPORT"
-echo "MEMORY USAGE:" >> "$REPORT"
+echo "3. MEMORY INFORMATION" >> "$REPORT"
 grep -E 'MemTotal|MemAvailable|MemFree' /proc/meminfo >> "$REPORT"
 
-# Active user processes
 echo "" >> "$REPORT"
-echo "ACTIVE USER PROCESSES:" >> "$REPORT"
-ps -u "$(whoami)" -o pid,comm,%mem --sort=-%mem >> "$REPORT"
+echo "4. ACTIVE USER PROCESSES" >> "$REPORT"
+ps -u "$USER" -o pid,comm,%mem --sort=-%mem >> "$REPORT"
 
 echo "" >> "$REPORT"
+echo "====================================" >> "$REPORT"
 echo "Report generated successfully."
